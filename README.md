@@ -1,16 +1,62 @@
-#campus_navigation
+# Campus Navigation System
 
-A new Flutter project.
+Campus Navigation System is a Flutter-based smart navigation application designed to help students, faculty, and visitors easily locate buildings, departments, classrooms, laboratories, offices, and other facilities within a campus environment.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+* Interactive campus map
+* Destination-based navigation
+* Real-time route guidance
+* Department and building search
+* User-friendly Flutter interface
+* Location tracking and route planning
+* Campus facility navigation
+* Cross-platform mobile application
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+* Flutter
+* Dart
+* Google Maps / OpenStreetMap
+* Geolocation Services
+* REST APIs
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Application Modules
+
+### Navigation Module
+
+Provides route planning and guidance to selected destinations.
+
+### Map Module
+
+Displays campus maps and destination locations.
+
+### Search Module
+
+Allows users to search for departments, classrooms, laboratories, and facilities.
+
+### Location Tracking
+
+Tracks user location and updates navigation routes in real time.
+
+## Project Objectives
+
+* Improve navigation within large campuses
+* Reduce time spent locating facilities
+* Enhance visitor and student experience
+* Provide a digital campus guidance solution
+
+## Future Enhancements
+
+* Voice-guided navigation
+* Indoor navigation support
+* QR-based location detection
+* Emergency route guidance
+* Real-time crowd monitoring
+* Multi-campus support
+
+## Author
+
+Renjith M
+
+Campus Navigation System – Smart Navigation and Route Guidance Platform for Educational Institutions.
